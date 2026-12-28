@@ -93,11 +93,11 @@ The Rules sheet leaves a few things open. Each choice below is one setting in th
 
 | Member           | Role                                                                                     |
 | ---------------- | ---------------------------------------------------------------------------------------- |
-| Aditya Bahuguna  | Team lead: product, scope and rule-interpretation decisions; review of all code and docs |
-| Prapti Bhandari  | _to be filled_                                                                           |
-| Avdhesh Rawat    | _to be filled_                                                                           |
-| Komakshi Janwani | _to be filled_                                                                           |
-| Prishita Tanwar  | _to be filled_                                                                           |
+| Aditya Bhauguna  | Backend developer                                                                        |
+| Prapti Bhandari  | Team lead: product, scope and rule-interpretation decisions; review of all code and docs |
+| Avdhesh Rawat    | Fronent developer                                                                        |
+| Komakshi Janwani | UI/UX Design.                                                                            |
+| Prishita Tanwar  | Fronent , UI/UX                                                                          |
 
 **AI-assisted development:** built with **Claude Code** (Anthropic, Claude Opus 5.5) as a coding agent under the team's direction. The agent wrote code, tests and docs, and every rule interpretation was decided by Aditya. The app itself uses **no AI model at runtime**: every risk label comes from the deterministic engine.
 
